@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boka biljetter – Teater Scen Ankomst</title>
+<style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: auto; padding: 20px; }
+    h1 { text-align: center; }
+    form { display: flex; flex-direction: column; }
+    label { margin-top: 10px; }
+    input, select, textarea { padding: 8px; margin-top: 5px; }
+    button { margin-top: 15px; padding: 10px; background: #222; color: white; border: none; cursor: pointer; }
+    button:hover { background: #444; }
+    .swish-info { background: #f0f0f0; padding: 10px; margin-top: 20px; }
+</style>
+</head>
+<body>
+
+<h1>Boka biljetter</h1>
+<p>Välkommen till <strong>Vårt arv till eftervärlden</strong> – premiär i september! Fyll i formuläret nedan och swisha för att boka dina biljetter.</p>
+
+<div class="swish-info">
+    <h3>Swish-info</h3>
+    <p>Swisha <strong>150 kr/biljett</strong> till: <strong>070-123 45 67</strong></p>
+    <p>Meddelande: <strong>Teater + ditt namn</strong></p>
+</div>
+
+<form action="https://formsubmit.co/DITT-MAIL" method="POST">
+    <label>Namn:</label>
+    <input type="text" name="Namn" required>
+
+    <label>E-post:</label>
+    <input type="email" name="Email" required>
+
+    <label>Antal biljetter:</label>
+    <select name="Antal biljetter" required>
+        <option value="">Välj...</option>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+    </select>
+
+    <label>Meddelande (frivilligt):</label>
+    <textarea name="Meddelande"></textarea>
+
+    <!-- Skicka till tack-sida -->
+    <input type="hidden" name="_next" value="https://dinhemsida.se/tack.html">
+    <!-- Stäng av captcha -->
+    <input type="hidden" name="_captcha" value="false">
+
+    <button type="submit">Boka biljett</button>
+</form>
+
+<p>Efter att du skickat in formuläret och vi ser din Swish-betalning får du ett bekräftelsemail.</p>
+
+</body>
+</html>
